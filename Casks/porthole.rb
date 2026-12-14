@@ -1,6 +1,6 @@
 cask "porthole" do
-  version "0.1.0"
-  sha256 :no_check # Updated by .github/workflows/release.yml with SHA-256 from build/SHA256SUMS.txt
+  version "0.1.1"
+  sha256 "cd847f7c4e87da8171fa7bf3f0165a8f8b72f4819880f7b756ae315ebe8da5f4" # Updated by .github/workflows/release.yml with SHA-256 from build/SHA256SUMS.txt
 
   url "https://github.com/thekeldeo/porthole/releases/download/v#{version}/Porthole-v#{version}.dmg",
       verified: "github.com/thekeldeo/porthole/"
