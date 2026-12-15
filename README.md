@@ -4,17 +4,15 @@ Official Homebrew Cask tap for [Porthole](https://porthole.app) — a native Swi
 
 ## Install
 
-For current staged pre-notarization releases (avoids macOS Gatekeeper quarantine on first launch):
-
-```bash
-brew install --cask --no-quarantine thekeldeo/tap/porthole
-```
-
-Once Apple Developer ID notarization is enabled on releases:
-
 ```bash
 brew install --cask thekeldeo/tap/porthole
 ```
+
+> **Pre-notarization note:** Current staged releases are ad-hoc signed while Apple Developer ID notarization is being finalized. If macOS Gatekeeper warns on first launch, run:
+>
+> ```bash
+> xattr -dr com.apple.quarantine /Applications/Porthole.app
+> ```
 
 ## Links
 
