@@ -1,6 +1,6 @@
 cask "devsport" do
-  version "0.2.0"
-  sha256 "66c06fe6f8ff5e02a61cea8d0d9d25178e338035ab70866dec5416a19628b0da" # Updated by .github/workflows/release.yml with SHA-256 from build/SHA256SUMS.txt
+  version "0.3.0"
+  sha256 "5a5eca884485e3cd4e79cd1d2252a4218853f09150c238dfc7341be89fc81d31" # Updated by .github/workflows/release.yml with SHA-256 from build/SHA256SUMS.txt
 
   url "https://github.com/thekeldeo/devsport/releases/download/v#{version}/Devsport-v#{version}.dmg"
   name "Devsport"
